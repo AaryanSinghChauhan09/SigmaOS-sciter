@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-sciter"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Sciter embeddable HTML/CSS/JS UI engine"
+
+[contract]
+provides = ["sciter"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test --offline"

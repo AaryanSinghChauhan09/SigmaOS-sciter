@@ -13,3 +13,12 @@ Sciter embeddable HTML/CSS/JS UI engine for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+```sh
+sigmaos-sciter info                        runtime/binding detection
+sigmaos-sciter env                         environment exports
+sigmaos-sciter run <script.py> [args...]   run a script with the runtime
+sigmaos-sciter check <module>              check a Python module import
+```
