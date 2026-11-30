@@ -61,4 +61,48 @@ mod tests {
             assert!(line.contains('='));
         }
     }
+
+    #[test]
+    fn test_render_env_empty() {
+        // Arrange
+        let rt = SciterRuntime::default();
+
+        // Act
+        let out = rt.render_env();
+
+        // Assert
+        assert!(out.is_empty());
+    }
+
+    #[test]
+    fn test_runtime_present_false() {
+        // Arrange
+        let rt = SciterRuntime { runtime_present: false, bindings: vec!["sciter".into()] };
+
+        // Act & Assert
+        assert!(!rt.is_usable());
+    }
+
+    #[test]
+    fn test_multiple_bindings() {
+        // Arrange
+        let rt = SciterRuntime {
+            runtime_present: true,
+            bindings: vec!["sciter".into(), "sciter.js".into()],
+        };
+
+        // Act & Assert
+        assert!(rt.is_usable());
+        assert_eq!(rt.bindings.len(), 2);
+    }
+
+    #[test]
+    fn test_default_runtime() {
+        // Arrange / Act
+        let rt = SciterRuntime::default();
+
+        // Assert
+        assert!(!rt.runtime_present);
+        assert!(rt.bindings.is_empty());
+    }
 }
