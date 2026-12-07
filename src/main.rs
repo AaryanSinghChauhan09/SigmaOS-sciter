@@ -29,14 +29,14 @@ fn check_import(module: &str) -> bool {
 }
 
 fn detect() -> sigmaos_sciter::SciterRuntime {
-    let mut rt = sigmaos_sciter::SciterRuntime::default();
-    rt.runtime_present = TOOLS.iter().any(|t| find_on_path(t).is_some());
-    rt.bindings = IMPORTS
-        .iter()
-        .filter(|m| check_import(m))
-        .map(|m| m.to_string())
-        .collect();
-    rt
+    sigmaos_sciter::SciterRuntime {
+        runtime_present: TOOLS.iter().any(|t| find_on_path(t).is_some()),
+        bindings: IMPORTS
+            .iter()
+            .filter(|m| check_import(m))
+            .map(|m| m.to_string())
+            .collect(),
+    }
 }
 
 fn usage() -> ! {
