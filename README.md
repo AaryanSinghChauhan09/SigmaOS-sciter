@@ -22,3 +22,7 @@ sigmaos-sciter env                         environment exports
 sigmaos-sciter run <script.py> [args...]   run a script with the runtime
 sigmaos-sciter check <module>              check a Python module import
 ```
+
+## See Also
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
