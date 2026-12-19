@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sciter-maintenance
-description: Maintain SigmaOS-sciter (system): Sciter embeddable HTML/CSS/JS UI engine
+description: "Maintain SigmaOS-sciter (system): Sciter embeddable HTML/CSS/JS UI engine"
 ---
 
 # SigmaOS-sciter Maintenance & Parity Skill
