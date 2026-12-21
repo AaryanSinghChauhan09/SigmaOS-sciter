@@ -4,7 +4,7 @@ Sciter embeddable HTML/CSS/JS UI engine
 
 ## Overview
 
-`SigmaOS-sciter` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-sciter` — Sciter embeddable HTML/CSS/JS UI engine. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
