@@ -3,7 +3,7 @@ name = "sigmaos-sciter"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS Sciter embeddable HTML/CSS/JS UI engine"
+description = "Sciter embeddable HTML/CSS/JS UI engine"
 
 [lib]
 name = "sigmaos_sciter"
