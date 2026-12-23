@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Sciter embeddable HTML/CSS/JS UI engine"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["sciter"]
